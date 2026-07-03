@@ -1,4 +1,4 @@
-# 
+# Turbo SummarizeX téléchargeur. Téléchargez et installez avec accès à l'API et prêt pour l'intégration — rapide, sécurisé et facile à utiliser.
 
 
 
